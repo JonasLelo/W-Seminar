@@ -28,6 +28,24 @@ Kopiere den Inhalt des Blocks ans Ende von **Quellen** und ersetze die Platzhalt
 
 <!-- Neue Quellen hier in aufsteigender Reihenfolge ergänzen. -->
 
+Quelle 1
+- Quellentyp: Wissenschaftlicher Konferenzbeitrag (Conference Paper)
+- Bibliografische Angaben: Wei, Hua et al. „CoLight: Learning Network-level Cooperation for Traffic Signal Control.“ Proceedings of the 28th ACM International Conference on Information and Knowledge Management, 2019, S. 1913–1922.
+- DOI oder URL, ggf. Abrufdatum: https://doi.org/10.1145/3357384.3357902
+- Status: Gefunden / gelesen / verwendet (bitte nur ankreuzen, wenn du die Quelle selbst gelesen und in deiner Arbeit genutzt hast).
+- Fundstelle und Kernaussage: Der Beitrag beschreibt das KI-Modell „CoLight“, das mithilfe von künstlicher Intelligenz mehrere Ampelanlagen miteinander koordiniert. Dabei berücksichtigt es die Verkehrssituation an benachbarten Kreuzungen. In Experimenten konnte das Modell bessere Ergebnisse als verschiedene Vergleichsmethoden erzielen.
+- Wofür brauche ich die Quelle? Ich verwende die Quelle, um zu zeigen, wie KI Ampelschaltungen intelligenter steuern und den Verkehrsfluss verbessern kann. Dadurch können Wartezeiten an Kreuzungen möglicherweise verringert werden.
+
+Quelle 2
+- Quellentyp: Wissenschaftlicher Zeitschriftenartikel
+- Bibliografische Angaben: Cicchino, Jessica B. „Convenience or safety system? Crash rates of vehicles equipped with partial driving automation.“ Traffic Injury Prevention, 26, 6, 2025, S. 631–641.
+- DOI oder URL, ggf. Abrufdatum: https://doi.org/10.1080/15389588.2024.2448511
+- Status: Gefunden / gelesen / verwendet (bitte nur ankreuzen, wenn du die Quelle selbst gelesen und in deiner Arbeit genutzt hast).
+- Fundstelle und Kernaussage: Die Studie untersucht, ob Fahrzeuge mit teilautomatisierten Fahrsystemen tatsächlich weniger Unfälle haben. Die Ergebnisse liefern keinen überzeugenden Nachweis dafür, dass solche Systeme allein Unfälle verhindern.
+- Wofür brauche ich die Quelle? Ich verwende die Quelle, um die Risiken und Grenzen von KI-gestützten Fahrerassistenzsystemen darzustellen. Sie zeigt, dass teilautomatisierte Systeme nicht automatisch für mehr Sicherheit sorgen und dass man sich nicht vollständig auf die Technik verlassen sollte.
+
+
+
 ## Beispiel
 
 ### Q00
