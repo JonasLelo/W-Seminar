@@ -28,7 +28,33 @@ Kopiere den Inhalt des Blocks und füge ihn unter **Einträge** ein. Ersetze die
 
 <!-- Neue Einträge hier einfügen, der neueste zuerst. -->
 
-2026-11-23 - Erstellung des GitHub-Repositories und Einladung der Lehrkraft  
+2026-11-23 – Erstellung des GitHub-Repositories
+
+-Arbeitsschritt: Ich habe ein GitHub-Repository erstellt und meine Lehrkraft eingeladen.
+-Ergebnis oder Entscheidung: Die organisatorische Grundlage für das Projekt wurde geschaffen.
+-Beleg: GitHub-Repository.
+-Offene Frage oder Hindernis (falls vorhanden): Keine.
+-Nächster Schritt und Termin: Mit der Recherche fortfahren.
+
+
+2026-12-07 – Recherche zu KI im Straßenverkehr
+
+-Arbeitsschritt: Ich habe zwei wissenschaftliche Studien zu KI-gesteuerten Ampeln und teilautomatisierten Fahrsystemen gelesen Q01 Q02.
+-Ergebnis oder Entscheidung: KI kann den Verkehrsfluss verbessern, verhindert aber nicht automatisch Unfälle.
+-Beleg: Q01 und Q02.
+-Offene Frage oder Hindernis (falls vorhanden): Welche Risiken entstehen bei der praktischen Anwendung?
+-Nächster Schritt und Termin: Weitere Einsatzmöglichkeiten und Risiken untersuchen.
+
+
+
+2026-12-14 – Recherche zu autonomem Fahren
+
+-Arbeitsschritt: Ich habe zwei Quellen zu den Auswirkungen autonomen Fahrens gelesen Q03 Q04.
+-Ergebnis oder Entscheidung: Autonomes Fahren könnte die Verkehrssicherheit verbessern und Unfälle reduzieren.
+-Beleg: Q03 und Q04.
+-Offene Frage oder Hindernis (falls vorhanden): Wie realistisch sind die Prognosen?
+-Nächster Schritt und Termin: Weitere Studien recherchieren.
+ 
 
 ## Beispiel
 
