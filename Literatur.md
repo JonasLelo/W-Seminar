@@ -47,12 +47,20 @@ Quelle 2 (07.12.2026)
 
 Quelle 3 (14.12.2026)
 - Quellentyp: Journalistische Online-Quelle (Beitrag auf einer Website).
--Bibliografische Angaben: Wirth, Gabriel. „Macht autonomes Fahren die Straßen sicherer?“ tagesschau.de. ARD-aktuell, 31.10.2025.
--DOI oder URL, ggf. Abrufdatum: https://www.tagesschau.de/wirtschaft/digitales/autonomes-fahren-autobranche-100.html (Zugriff am 14.12.2026).
--Status: gelesen
--Fundstelle und Kernaussage: Die Allianz prognostiziert, dass autonomes Fahren die Zahl der Verkehrsunfälle in Europa bis 2035 um 20 % und bis 2060 um mehr als 50 % reduzieren könnte.
--Wofür brauche ich die Quelle? Ich verwende die Quelle, um das Potenzial des autonomen Fahrens zur Verbesserung der Verkehrssicherheit und zur Verringerung von Unfällen darzustellen.
+- Bibliografische Angaben: Wirth, Gabriel. „Macht autonomes Fahren die Straßen sicherer?“ tagesschau.de. ARD-aktuell, 31.10.2025.
+- DOI oder URL, ggf. Abrufdatum: https://www.tagesschau.de/wirtschaft/digitales/autonomes-fahren-autobranche-100.html (Zugriff am 14.12.2026).
+- Status: gelesen
+- Fundstelle und Kernaussage: Die Allianz prognostiziert, dass autonomes Fahren die Zahl der Verkehrsunfälle in Europa bis 2035 um 20 % und bis 2060 um mehr als 50 % reduzieren könnte.
+- Wofür brauche ich die Quelle? Ich verwende die Quelle, um das Potenzial des autonomen Fahrens zur Verbesserung der Verkehrssicherheit und zur Verringerung von Unfällen darzustellen.
 
+Quelle 4 (14.12.2026)
+- Quellentyp: Wissenschaftliche Studie / Projektveröffentlichung eines Forschungs- und Beratungsinstituts.
+- Bibliografische Angaben: Prognos. „Gesellschaftliche Effekte des autonomen Fahrens.“ Prognos, 2026.
+- DOI oder URL, ggf. Abrufdatum: https://www.prognos.com/de/projekt/gesellschaftliche-effekte-autonomes-fahren (Zugriff am 14.12.2026).
+- Status: gelesen
+- Fundstelle und Kernaussage: Die Studie untersucht die wirtschaftlichen, ökologischen und gesellschaftlichen Auswirkungen autonomen Fahrens im öffentlichen Personennahverkehr. Sie zeigt unter anderem, dass autonome Fahrzeuge bis zu 8.000 Unfälle mit Personenschaden jährlich vermeiden könnten. 
+  Prognos
+- Wofür brauche ich die Quelle? Ich verwende die Quelle, um mögliche Verbesserungen der Verkehrssicherheit und Effizienz durch autonomes Fahren sowie dessen gesellschaftliche Auswirkungen darzustellen.
 
 
 ## Beispiel
